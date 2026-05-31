@@ -1,0 +1,161 @@
+.main {
+   background-color: var(--bodyColor);
+}
+
+.filters {
+    padding-top: 100px;
+    padding-bottom: 80px;
+}
+.filters__wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    /*align-items: center;  /* выравнивание по вертикали */
+    align-items: self-start;
+    justify-content: space-between; /* выравнивание по горизонтали: по бокам */
+}
+ .filters__title {
+    color: var(--mainColor);
+    font-size: 36px;
+    font-weight: 600;
+ }
+ .filters__form {
+   display: flex;
+   flex-wrap: wrap;
+   align-items: center;
+   /*flex-direction: column;*/
+   gap: 20px;
+ }
+ .filters__form-seek {
+   color: var(--accentColor);
+   font-size: 24px;
+   font-weight: 600;
+   align-self: start;
+ }
+ .filtres__label {
+   display: flex;
+   flex-direction: column;
+   gap: 10px;
+   color: var(--mainColor);
+ }
+
+ #inputYear {
+    width: 120px;
+    margin-right: 15px;
+ }
+ #inputName {
+    width: 300px;
+ }
+
+ .filters__form-btn {
+    color: var(--mainColorOpacity);
+    font-size: 16px;
+    border: 1px solid var(--mainColor);
+    border-radius: 20px;
+    padding: 15px 30px;
+    max-width: 245px;
+    max-height: 67px;
+    text-align: center;
+    align-self: flex-end;
+    /*background-color: transparent;*/ /*прозрачный фон*/
+    background-color: var(--secondaryColor);
+    margin-left: 15px; 
+    transition: var(--transition);
+}
+.filters__form-btn:hover {
+    background-color: transparent;
+}
+ #filters__formMessage {
+   color: var(--mainColorOpacity);
+   font-size: 20px;
+   /*text-align: center;*/
+   margin-top: 20px;
+ }
+
+ .top250__card {
+    display: flex;
+    flex-direction: column;
+    justify-content: center; /* выравниваем по вертикали */
+    color: var(--mainColor);
+    /*margin-bottom: 60px;*/
+ }
+ .top250__card-wrapper {
+   display: flex;
+   flex-wrap: wrap;
+   justify-content: center; /* выравниваем по вертикали */
+   color: var(--mainColor);
+   margin-bottom: 60px;
+ }
+ .top250__card-grandPlace {
+    font-size: 100px;
+    font-weight: 600;
+    color: var(--accentColor);
+    margin-right: 40px;
+ }
+ .top250__card-topPlace {
+   font-size: 70px;
+   font-weight: 600;
+   color: var(--mainColor);
+   margin-right: 48px;
+ }
+ .top250__card-middlePlace {
+   font-size: 50px;
+   font-weight: 600;
+   color: var(--mainColor);
+   margin-right: 40px;
+ }
+ .top250__card-bottomPlace {
+   font-size: 40px;
+   font-weight: 600;
+   color: var(--mainColor);
+   margin-right: 45px;
+ }
+ .top250__card-img {
+    background-color: var(--mainColorOpacity);
+    width: 170px;
+    height: 240px;
+    border-radius: 10px;
+    margin-top: 15px;
+    margin-right: 50px;
+    /*display: block;  /* чтобы сработал отступ справа */
+ }
+ .top250__card-info {
+    max-width: 600px;
+    margin-top: 15px;
+    margin-right: 85px;
+ }
+ .top250__card-title {
+    font-size: 24px;
+    font-weight: 500;
+    margin-bottom: 15px;
+ }
+.top250__card-description {
+    font-size: 20px;
+    font-weight: 400;
+    margin-bottom: 15px;
+}
+.top250__card-rating{
+    font-size: 18px;
+    font-weight: 400;
+    margin-bottom: 15px;
+}
+.top250__card-data-item {
+    margin-bottom: 30px;
+    margin-top: 25px;
+}
+.top250__card-data-title {
+    font-size: 18px;
+    font-weight: 400;
+    margin-bottom: 7px;
+}
+.top250__card-data-text {
+    font-size: 16px;
+    font-weight: 400;
+}
+
+.films__card-link {
+   max-width: 245px;
+}
+.films__pageInfo {
+   justify-content: center;
+}

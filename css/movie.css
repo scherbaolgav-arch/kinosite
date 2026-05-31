@@ -1,0 +1,79 @@
+.main {
+    background-color: var(--bodyColor);
+}
+.movie {
+    padding: 100px 0;
+}
+.movie__title {
+    font-size: 32px;
+    font-weight: 600;
+    color: var(--mainColor);
+    margin-bottom: 30px;
+}
+.movie__wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    align-items: start;
+    /*justify-content: space-between;*/
+}
+.movie__img {
+    width: 500px;
+    /*height: 700px;*/
+    border-radius: 10px;
+    background-color: var(--mainColorOpacity);
+}
+.movie__data {
+    max-width: 900px;
+    color: var(--mainColor);
+}
+.movie__description {
+    font-style: 20px;
+    margin-bottom: 20px;
+}
+.movie__genres {
+    font-style: 16px;
+    margin-bottom: 40px;
+}
+.movie__info {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+    margin-bottom: 40px;
+}
+.movie__info-title {
+    font-style: 18px;
+    font-weight: 400;
+    margin-bottom: 10px;
+}
+.movie__info-text {
+    font-style: 16px;
+}
+.movie__rating {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 80px;
+}
+.movie__actors-list {
+    list-style-image: url("../icons/space.svg");
+    list-style-position: inside;
+}
+.movie__actors-title {
+    font-style: 18px;
+    font-weight: 400;
+    margin-bottom: 20px;
+}
+.movie__actors-name {
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+.similarMovie {
+    padding-bottom: 100px;
+    color: var(--mainColor);
+}

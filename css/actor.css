@@ -1,0 +1,99 @@
+.main {
+    background-color: var(--bodyColor);
+}
+.actors {
+    padding: 100px 0;
+}
+.actors__viewed {
+    padding-bottom: 100px;
+}
+.actors__maps {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, 270px);
+    justify-content: center;
+    gap: 30px;
+}
+.actor__map {
+    width: 270px;
+    border: 1px solid var(--mainColor);
+    border-radius: 10px;
+    padding: 11px 11px 20px;
+    cursor: pointer;
+    transition: var(--transition);
+}
+.actor__map:hover {
+    background-color: var(--secondaryColor);
+    box-shadow: 10px 10px 10px var(--mainColorOpacity);
+}
+.actors-img {
+    display: block;
+    width: 100%;
+    border-radius: 10px;
+    background-color: var(--secondaryColor);
+    margin-bottom: 22px;
+}
+.actors-name {
+    text-align: center;
+    font-weight: 400;
+    font-size: 20px;
+    color: var(--mainColor);
+}
+
+.popup {
+    max-width: 1000px;
+    border: 1px solid var(--mainColor);
+    border-radius: 20px;
+    padding: 30px;
+    position: fixed;
+    top: 50%;  /* чтобы popup б. по центру: вертик-е центрир-е: ставит верхний край эл-та в центр родителя */
+    left: 50%; /* горизонт. центрир-е: ставит левый край эл-та в центр род-ля */
+    transform: translate(-50%, -50%); /* сдвиг на −50 % по X и Y: сдвигает элемент влево и вверх на половину его ширины. */
+    display: none;
+    background-color: var(--secondaryColor);
+    color: var(--mainColor);
+}
+.popup__close {
+    background-image: url(../img/close.png);
+    background-position: center;
+    width: 30px;
+    height: 30px;
+    background-size: contain;  /*картинка во всю ширину и высоту*/
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+    position: absolute; /*вырывает из потока*/
+    right: 30px; /*прижимает крестик к правому краю*/
+}
+.popup__wrapper {
+    display: flex;
+    gap: 45px;
+    align-items: start;
+    margin-bottom: 30px;
+}
+.popup__img {
+    background-color: var(--mainColorOpacity);
+    border-radius: 10px;
+}
+.popup__info {
+    max-width: 400px;
+}
+.popup__name {
+    font-size: 50px;
+    font-weight: 400;
+    margin: 30px 0 70px;
+
+}
+.popup__title {
+    font-size: 24px;
+    font-weight: 400;
+    margin-bottom: 20px;
+}
+.popup__text {
+    font-size: 20px;
+    font-weight: 400;
+    margin-bottom: 30px;
+}
+#popup__btnClose {
+    display: block;
+    margin: 0 auto;
+}

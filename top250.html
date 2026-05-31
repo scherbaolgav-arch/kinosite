@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Топ 250 фильмов</title>
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/font.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/top250.css">
+    <link rel="stylesheet" href="css/media.css">
+</head>
+<body>
+<div class="header-placeholder"></div>
+
+<main class="main">
+
+    <section class="filters">
+        <div class="container">
+            <div class="filters__wrapper">
+                <h1 class="filters__title">Топ 250 фильмов</h1>
+                <form class="filters__form">
+                    <h3 class="filters__form-seek">ПОИСК:</h3>         
+                    <div class="filtres__label">
+                        <label for="inputYear">По году выпуска</label>
+                            <input class="subscribe__form-input" id="inputYear" type="number" placeholder="Год">
+                    </div>
+                    <div class="filtres__label">
+                        <label for="inputName">По названию фильма</label>
+                            <input class="subscribe__form-input" id="inputName" type="text" placeholder="Название фильма">
+                    </div>            
+                        <button class="filters__form-btn" type="submit">Показать результат</button>
+                    <p id="filters__formMessage"></p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <section class="top250">
+        <div class="container">           
+            <div class="top250__cards">
+                
+            </div>
+            <div class="films__pageInfo">
+                <button id="films__prevBtn" class="films__prevBtn">↩︎</button>
+                <p id="pageInfo"></p>
+                <button id="films__nextBtn" class="films__nextBtn">↪︎</button>
+            </div>
+        </div>
+    </section>
+
+    <div class="subscribe-placeholder"></div>
+</main>
+
+<div class="footer-placeholder"></div>
+
+<script src="js/getBlocks.js"></script>
+<script src="js/burgerMenu.js"></script>
+<script src="js/top250.js"></script>
+<script src="js/updateUI.js"></script>
+</body>
+</html>

@@ -1,0 +1,305 @@
+:root {
+    --mainColor: #52523d;
+    --mainColorOpacity: rgba(82, 82, 61, .7);
+    --secondaryColor: #e3f0da;
+    --accentColor: #95bb6a;
+    --bodyColor: #fcfaed;
+    --transition: all .3s ease;
+    --paddingComponents: 20px 30px;
+}
+
+body {
+    font-family: "PlaypenSans", sans-serif;
+    background-color: var(--bodyColor);
+}
+
+.container {
+    max-width: 1500px;
+    margin: 0 auto;
+}
+
+.loading {
+    pointer-events: none;  /* нельзя кликать: откл. обработку любых событий мыши для эл-та */
+    position: relative;  /* относит-о позицион-е: чтобы .loading::after позиц-ался относит-о границ .loading, а не всего окна браузера */
+}
+.loading::after {
+    content: "";  /* обязательное св-во: без него псевдоэлемент не отобразится */
+    position: absolute; /* Выводит из норм-го потока док-та, он больше не занимает места среди др. эл-ов */
+    inset: 0;  /* Сокращ-ая запись для top: 0; right: 0; bottom: 0; left: 0;  растягивает на всю ширину и высоту родит-го эл-та*/
+    background: rgba(0,0,0,0.5) url("../img/loading.png") no-repeat center center; 
+}
+
+.header {
+    background-color: var(--mainColor);
+    padding: 15px;
+}
+.header__wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.header__menu-burger {
+    display: none;
+    position: relative;
+    /*z-index: 1;*/
+}
+.header__menu-list {
+    display: flex;
+    gap: 35px;
+    font-size: 16px;
+}
+.header__menu--active {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    position: absolute;
+    right: 0;
+    background-color: var(--mainColor);
+    min-width: 150px;
+    padding: 15px;
+    margin-top: 33px;
+}
+.header__menu-link, .footer__menu-link, .footer__contacts-item, .footer__polit, .footer__copyright {
+    color: var(--secondaryColor);
+    transition: var(--transition);
+}
+.header__menu-link:hover, .footer__menu-link:hover, .footer__contacts-item:hover, .footer__polit:hover, .footer__copyright:hover{
+    color: var(--accentColor);
+}
+.header__cta {
+    font-size: 18px;
+    font-weight: 600;
+    color: var(--mainColor);
+    background-color: var(--accentColor);
+    border-radius: 20px;
+    padding: var(--paddingComponents);
+    transition: var(--transition);
+}
+.header__cta:hover {
+    background-color: var(--secondaryColor);
+}
+
+.main {
+    flex: 1;
+}
+.hero {
+    background: url(../img/mainBg.jpg);
+    background-size: cover;
+    padding: 200px 0 200px;
+    color: var(--mainColor);
+}
+.hero__title {
+    font-size: 120px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+.hero__subtytle {
+    font-size: 28px;
+    margin-bottom: 25px;
+}
+.hero__cta {
+    color: var(--mainColor);
+    font-size: 20px;
+    background-color: var(--accentColor);
+    border-radius: 20px;
+    padding: var(--paddingComponents);
+    max-width: 190px;
+    text-align: center;
+    transition: var(--transition);
+}
+.hero__cta:hover {
+    background-color: var(--mainColor);
+    color: var(--secondaryColor);
+}
+
+.title {
+    font-size: 24px;
+    font-weight: 500;
+    margin-bottom: 30px;
+    color: var(--mainColor);
+}
+
+.films {
+    padding: 100px 0;
+    color: var(--mainColor);
+    background-color: var(--bodyColor);
+}
+.films__cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, 270px);  /* столько колонок, сколько поместится С шириной в 270px */
+    grid-auto-rows: auto;
+    gap: 30px;   
+    justify-content: center;
+}
+.films__card {
+    border: 1px solid var(--mainColor);
+    border-radius: 10px;
+    width: 270px;
+    padding: 10px;
+}
+.films__card-img {
+    display: block;
+    background-color: var(--accentColor);
+    width: 250px;
+    height: 375px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+.films__card-title {
+    font-size: 16px;
+    font-weight: 400;
+    height: 45px;
+    margin-bottom: 15px;
+}
+.films__card-wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+.films__card-text, .films__card-rating {
+    font-size: 16px;
+}
+.films__card-link {
+    color: var(--mainColor);
+    border: 1px solid var(--accentColor);
+    border-radius: 20px;
+    padding: 15px 30px;
+    text-align: center;
+    transition: var(--transition);
+    /*width: 248px;*/
+}
+.films__card-link:hover {
+    background-color: var(--accentColor);
+}
+.films__pageInfo {
+    display: flex;
+    align-items: center;
+}
+#pageInfo {
+    font-size: 24px;
+    color: var(--mainColor);
+}
+.films__nextBtn, .films__prevBtn {
+    background-color: transparent;
+    border: none;
+    font-size: 48px;
+    color: var(--mainColor);
+}
+.films__nextBtn:not(:disabled):hover,     /* :not(:disabled) → применяй hover только если кнопка активна */
+.films__prevBtn:not(:disabled):hover {
+    color: var(--accentColor);
+}
+.films__btnDisabled {
+    color: var(--secondaryColor);
+}
+
+.subscribe {
+    background-color: var(--accentColor);
+    color: var(--mainColor);
+    padding: 30px 0 70px;
+}
+.subscribe__wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: space-between;
+    align-items: center;
+}
+.subscribe__form {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+.subscribe__form-input {
+    font-size: 16px;
+    border: 1px solid var(--mainColor);
+    border-radius: 20px;
+    padding: 15px 30px;
+    background-color: transparent;   /* фон - прозрачный */
+    outline: none; 
+    width: 300px;
+}
+.subscribe__form-input.active__form {
+    box-shadow: 0 0 15px 1px red;
+}
+.subscribe__form-input::placeholder {
+    color: var(--mainColorOpacity);
+}
+.subscribe__form-btn {
+    background-color: var(--mainColor);
+    color: var(--secondaryColor);
+    padding: var(--paddingComponents);
+    border-radius: 20px;
+    font-size: 16px;
+    border: none;
+    cursor: pointer;
+    width: 156px;
+}
+.subscribe__form-btn:hover {
+    color: var(--accentColor);
+}
+.toast {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+
+    padding: 15px 20px;
+    border-radius: 10px;
+
+    background-color: var(--secondaryColor);
+    color: var(--mainColor);
+
+    opacity: 0;  /* делает эл-т полностью прозрачным (невидимым) */
+    pointer-events: none; /* отключает реакцию на мышь и касания */ 
+
+    transition: var(--transition);
+}
+.toast.active {
+    opacity: 1; /* эл-т полностью видимый */
+}
+
+.footer {
+    background-color: var(--mainColor);
+    padding: 20px;
+}
+.footer__wrapper-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.footer__contacts {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    padding: 25px 0;
+}
+.footer__menu-item {
+    padding: 7px 0;
+}
+.footer__polit, .footer__copyright {
+    padding: 7px 0;
+}
+
+.politics {
+    margin: 100px 20px;
+    background-color: var(--bodyColor);
+}
+.politics__paragraph {
+    font-size: 18px;
+    font-weight: 500;
+    margin: 15px 40px;
+}
+.politics__text {
+    margin: 5px;
+}
+.politics__page {
+    font-size: 16px;
+    margin: 50px 0 0 30px;
+}
+.politics__data {
+    font-size: 16px;
+    margin: 20px 0 0 30px;
+}

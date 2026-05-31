@@ -1,0 +1,10 @@
+{
+  "name": "КиноСайт",
+  "short_name": "КиноСайт",
+  "theme_color": "#95bb6a",
+  "background_color": "#e3f0da",
+  "display": "browser",
+  "orientation": "landscape",
+  "scope": "Служит базой данных о кинематографе",
+  "start_url": "/"
+}

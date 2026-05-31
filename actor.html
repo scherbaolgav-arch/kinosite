@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/font.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/actor.css">
+    <link rel="stylesheet" href="css/media.css">
+    <title>Актёры</title>
+</head>
+<body>
+    <div class="header-placeholder"></div>
+
+<main class="main">
+    <section class="actors">
+        <div class="container">
+            <h1 class="actors__title title">Актёры</h1>
+            <div class="actors__cards actors__maps">
+                
+            </div>
+            <div class="actors__pageInfo films__pageInfo">
+                <button id="actors__prevBtn" class="films__prevBtn">↩︎</button>
+                <p id="pageInfo"></p>
+                <button id="actors__nextBtn" class="films__nextBtn">↪︎</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="actors__viewed">
+        <div class="container">
+            <h2 class="actorsViewed__title title">Последние просмотренные</h2>
+            <div class="actorsViewed__cards actors__maps">
+                
+            </div>
+        </div>
+    </section>
+
+    <div class="popup">
+        <button class="popup__close"></button>
+        <div class="popup__wrapper">
+            <img class="popup__img" src="#" alt="${actor.nameRu || actor.nameEn || 'Информация об актере'}">
+            <div class="popup__info">
+                <h3 class="popup__name"></h3>
+                <h4 class="popup__films popup__title">Фильмография</h4>
+                <p class="popup__description popup__text"></p>
+            </div>
+        </div>
+        <h4 class="popup__profession popup__title">Профессия</h4>
+        <p class="popup__professionKey popup__text"></p>
+        <button id="popup__btnClose" class="subscribe__form-btn">Закрыть</button>
+    </div>
+
+    <div class="subscribe-placeholder"></div>
+</main>
+
+    <div class="footer-placeholder"></div>
+ 
+    <script src="js/getBlocks.js"></script>
+    <script src="js/burgerMenu.js"></script>
+    <script src="js/actor.js"></script>
+    <script src="js/updateUI.js"></script>
+</body>
+</html>
